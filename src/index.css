@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Official ON THE GO Brand Palette */
+  --color-navy: #08082B;
+  --color-purple: #650078;
+  --color-yellow: #F5D600;
+  --color-richblack: #111111;
+  --color-purewhite: #FFFFFF;
+  --color-lavender: #E9E5F0;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-navy: #08082B;
+  --bg-purple: #650078;
+  --bg-card: #111111;
+  --accent-yellow: #F5D600;
+  --ink-white: #FFFFFF;
+  --ink-lavender: #E9E5F0;
+}
+
+html {
+  background-color: #08082B;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #08082B;
+  color: #FFFFFF;
+  margin: 0;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tunnel-stage {
+  perspective: 1100px;
+  perspective-origin: 50% 50%;
+}
+
+.tunnel-world {
+  transform-style: preserve-3d;
+}
+
+.otg-hero-bg {
+  background: radial-gradient(circle at 80% 25%, #650078 0%, #37004A 42%, #08082B 88%);
+}
+
+.otg-promo-bg {
+  background: linear-gradient(95deg, #650078 0%, #3B0050 55%, #08082B 100%);
+}
+
+[data-parallax] {
+  will-change: transform;
+}
+
+.parallax-orb {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 9999px;
+  filter: blur(2px);
+  opacity: 0.34;
+  transform-origin: center;
+}
+
+.parallax-orb-one {
+  width: 26rem;
+  height: 26rem;
+  top: -11rem;
+  right: -8rem;
+  background: radial-gradient(circle, rgba(245, 214, 0, 0.32), rgba(101, 0, 120, 0) 68%);
+}
+
+.parallax-orb-two {
+  width: 22rem;
+  height: 22rem;
+  left: -10rem;
+  bottom: -8rem;
+  background: radial-gradient(circle, rgba(101, 0, 120, 0.58), rgba(8, 8, 43, 0) 70%);
+}
+
+.parallax-orb-menu {
+  width: 34rem;
+  height: 34rem;
+  right: -16rem;
+  top: 18%;
+  background: radial-gradient(circle, rgba(101, 0, 120, 0.46), rgba(8, 8, 43, 0) 70%);
+}
+
+.parallax-orb-branches {
+  width: 30rem;
+  height: 30rem;
+  left: -15rem;
+  bottom: -12rem;
+  background: radial-gradient(circle, rgba(245, 214, 0, 0.18), rgba(8, 8, 43, 0) 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-parallax] {
+    will-change: auto;
+  }
+}
